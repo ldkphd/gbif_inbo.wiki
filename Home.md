@@ -9,8 +9,8 @@ To use and install:
        packages - install package(s) from local files
        select compiled package \rinbotools\rinbotools_1.0.tar.gz
 3. Open example script (rinbotools_test\test_rinbotools.R)
-4. Update directory to example file (rinbotools_test\gbif_example.csv)
-5. Install the required packages (warnings will be shown is packages are not available)
+4. Install the required packages (warnings will be shown is packages are not available)
+5. Update directory to example file (rinbotools_test\gbif_example.csv)
 6. Run script
 
 
